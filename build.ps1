@@ -30,7 +30,7 @@ Copy-Item $libs.FullName "$build\input\"
 Write-Host "3/4 Building $name.exe with jpackage (takes a minute)..."
 if (Test-Path $app) { Remove-Item -Recurse -Force $app }
 New-Item -ItemType Directory -Force $dest | Out-Null
-& jpackage --type app-image --name $name --app-version 1.0 `
+& jpackage --type app-image --name $name --app-version 1.1 `
     --input "$build\input" --main-jar easynotes92.jar --main-class com.esisa.notepad.Main `
     --icon "$build\easynotes92.ico" --dest $dest `
     --java-options '-Dfile.encoding=UTF-8' --java-options '--enable-native-access=ALL-UNNAMED' `
